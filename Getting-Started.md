@@ -10,5 +10,10 @@
   * Lip sync generation: [FaceFX](https://facefx.com/) (requires separately license)
 ### Download and Installation
 * Download and install the Unity Hub: https://unity.com/unity-hub 
-* Run the Unity Hub and log in with a Unity account.
-* Note: no need to install a Unity version yet.
+* Download and unzip project asset package; note, ensure destination path does NOT include any spaces
+### Using the Unity Project
+* Run the Unity Hub and log in with a Unity account
+  * Note, no need to install a Unity version just yet
+* Initialize...RideVH/VHUnityHDRP/runUnity.bat to download and run the proper version of Unity
+* Open and Play the main scene, Assets/Scenes/SampleScene
+  * Note, if generating a local standalone build, initial compile may take 1.5+ hours due to HDRP shader compilation. The subsequent iterative compile times will be much quicker.
