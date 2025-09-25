@@ -11,3 +11,5 @@ The main packages are:
 * RIDE.Cognition: contains interfaces, implementations, and samples for audio-visual sensing, speech recognition, natural language processing and text-to-speech
 
 To use any of these packages, search for edu.usc.ict.ride in Unity's package manager.
+
+Once set up, see the main RIDE's website [Getting Started](https://ride.ict.usc.edu/getting-started/) section for initial steps. 
