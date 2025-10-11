@@ -24,13 +24,9 @@ Set up a new character from [Character Creator](https://www.reallusion.com/chara
      1. Use *Delight* Face Mask to remove highlight on the character’s face  
      2. There may be visual artifacts if the participant is wearing eye makeup. Test different Eyelid Mask to remove artifacts and apply makeup assets to restore the makeup.  
 4. Apply clothing and skin assets as needed  
-   * NOTE: for first time use, copy over the Army OCP art assets from the Unity project (\Art\CC\CC_Accessories_Study) to the following local folder on your Windows machine: C:\Users\Public\Documents\Reallusion\Reallusion Custom\Cloth\Others
-   * Clothing: helmet, strap, shirt, pants, vest, boots.  
-   * Accessory: glasses  
-   * Hair:   
-     1. Men: *MaleNeutral, Undercut Fade*  
-     2. Women: *DoubleHigh*    
-5. Select the *helmet* in the *Scene* tab, then enable *Smooth Mesh* in the *Modify* tab.  
+   * NOTE: Ensure any custom assets are placed in the following local folder on your Windows machine: C:\Users\Public\Documents\Reallusion\Reallusion Custom\Cloth\Others
+   * This includes Clothing, Accessory and Hair assets.
+5. As appropriate, select the clothing assets in the *Scene* tab, and then enable *Smooth Mesh* in the *Modify* tab to improve appearance.  
 6. Set FacialProfileEditor/Viseme setting to *1:1 Direct*  
 <img width="416" height="648" alt="image" src="https://github.com/user-attachments/assets/1ad64563-6400-4aee-911b-8d6659191f49" />
 
