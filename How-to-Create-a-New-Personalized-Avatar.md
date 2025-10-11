@@ -43,8 +43,8 @@ Set up a new character from [Character Creator](https://www.reallusion.com/chara
 # How to Import to Unity
 
 1. Install [Character Creator Plugin](https://www.reallusion.com/auto-setup/unity/download.html) in the Unity Editor  
-2. Import the exported CC character asset folder into Unity by drag-and-drop.  
+2. Import the exported CC character asset folder into the Unity project \Assets by drag-and-drop.  
 3. Open CC plugin window: *Reallusion/ImportCharacters*  
-4. Select the imported character from the list on the left side of the window, then click *Build Materials* to process the shaders and materials.
+4. Select the imported character from the list on the left side of the window, select quality options, and then click *Build Materials* to process the shaders and materials.
 
 Note: Hair assets may appear white and shiny depending on Unity’s lighting settings. To fix this, select the material of the affected asset and enable *Receive SSR Transparent*.
