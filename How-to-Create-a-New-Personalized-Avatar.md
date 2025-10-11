@@ -34,6 +34,8 @@ Set up a new character from [Character Creator](https://www.reallusion.com/chara
    * File/Export/FBX/ClothedCharacter  
 <img width="975" height="710" alt="image" src="https://github.com/user-attachments/assets/ab4ae8e5-ef51-47de-9c83-7b6a3fceb8cf" />
 
+   * Target Tool Preset: Select Unity 3D and FBX Options, Mesh
+   * Other Settings: Ensure options checked as in the image; *Use Subdivided Mesh* checked to apply smoothing to the exported assets
    * *Convert Skinned Expressions to Morphs* must be enabled to export viseme blendshapes  
      1. *Mouth Open as Morph* must be disabled. Exporting with both options enabled will create duplicate sets of blendshapes.  
    * Make sure the export path is set to an empty folder.
