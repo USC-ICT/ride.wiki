@@ -33,6 +33,4 @@ When publishing work that uses RIDE, please cite one of the following papers:
   booktitle={Proceedings of the 2021 Interservice/Industry Training, Simulation, and Education Conference (I/ITSEC)},
   year={2021}
 }
-
-}
 ```
